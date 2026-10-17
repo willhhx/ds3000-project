@@ -19,6 +19,3 @@ The indicators are merged into one country-level table (regions and income group
 
 ## Approach
 Scatterplots and top/bottom 10 country comparisons, plus a line of best fit (NumPy) with functions to check how well it fits.
-
-## Team
-Will, Gillian and Kidus. See CONTRIBUTION_PLAN.md for who does what.
