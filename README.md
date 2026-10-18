@@ -19,3 +19,10 @@ The indicators are merged into one country-level table (regions and income group
 
 ## Approach
 Scatterplots and top/bottom 10 country comparisons, plus a line of best fit (NumPy) with functions to check how well it fits.
+
+## Who does what
+1. Motivation, questions and pipeline summary: Gillian
+2. Get, clean and merge the data: Will
+3. Visualizations: Gillian
+4. Model fit functions: Will
+5. Ethics: Kidus
